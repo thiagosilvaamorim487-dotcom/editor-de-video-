@@ -1,2 +1,2 @@
 # editor-de-video-
-consiste em um projeto manipulação de vídeos 
+consiste em um projeto de manipulação de vídeos 
